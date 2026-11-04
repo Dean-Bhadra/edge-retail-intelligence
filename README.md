@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="frontend/public/favicon.svg" width="80" alt="RetailSense Logo"/>
+  <img src="frontend/public/favicon.png" width="80" alt="RetailSense Logo"/>
 </p>
 
 <h1 align="center">🛒 RetailSense</h1>
