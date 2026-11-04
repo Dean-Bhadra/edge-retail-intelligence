@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Shrinkage Risk",
+  "type": "object",
+  "properties": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "track_id": {
+      "type": "integer"
+    },
+    "zone_id": {
+      "type": "string"
+    },
+    "risk_score": {
+      "type": "number"
+    },
+    "suspicious_behavior_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

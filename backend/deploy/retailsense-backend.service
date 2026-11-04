@@ -1,0 +1,15 @@
+[Unit]
+Description=RetailSense Consolidated Backend
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/retailsense
+EnvironmentFile=/home/pi/retailsense/.env
+ExecStart=/home/pi/retailsense/.venv/bin/python /home/pi/retailsense/run.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

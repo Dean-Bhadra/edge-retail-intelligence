@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Shelf Observation",
+  "type": "object",
+  "properties": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "shelf_id": {
+      "type": "string"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "current_stock_level": {
+      "type": "integer"
+    },
+    "max_capacity": {
+      "type": "integer"
+    },
+    "is_empty": {
+      "type": "boolean"
+    }
+  }
+}

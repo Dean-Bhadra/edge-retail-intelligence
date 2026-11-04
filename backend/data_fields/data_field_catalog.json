@@ -1,0 +1,18 @@
+{
+  "catalog_version": "1.0.0",
+  "last_updated": "2026-08-29T17:43:13Z",
+  "fields": [
+    {
+      "field_name": "sku",
+      "data_type": "string"
+    },
+    {
+      "field_name": "camera_id",
+      "data_type": "string"
+    },
+    {
+      "field_name": "timestamp",
+      "data_type": "datetime"
+    }
+  ]
+}

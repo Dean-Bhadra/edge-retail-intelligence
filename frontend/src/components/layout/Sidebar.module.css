@@ -1,0 +1,224 @@
+.sidebar {
+  width: 285px;
+  background: #ffffff;
+  border-right: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  z-index: 20;
+  user-select: none;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.02);
+}
+
+.brand {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0 var(--spacing-6);
+  border-bottom: 1px solid var(--border-light);
+  background: #ffffff;
+}
+
+.logoIconContainer {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  padding: 3px;
+}
+
+.brandIconImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brandMeta {
+  display: flex;
+  flex-direction: column;
+}
+
+.logoText {
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: -0.03em;
+  color: #0a2540;
+  line-height: 1.2;
+}
+
+.logoHighlight {
+  color: #00a887;
+}
+
+.versionBadge {
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: #00a887;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sectionLabel {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  padding: var(--spacing-6) var(--spacing-6) var(--spacing-3);
+}
+
+.nav {
+  flex: 1;
+  padding: 0 var(--spacing-4);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.16s ease;
+  position: relative;
+  border: 1px solid transparent;
+}
+
+.navItemContent {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.navIcon {
+  color: var(--text-muted);
+  transition: color 0.16s ease, transform 0.16s ease;
+}
+
+.navItem:hover {
+  background: #f8fafc;
+  color: var(--text-primary);
+  border-color: #e2e8f0;
+}
+
+.navItem:hover .navIcon {
+  color: #2563eb;
+  transform: translateX(1px);
+}
+
+.navItem.active {
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-weight: 600;
+  border-color: #bfdbfe;
+  box-shadow: inset 3px 0 0 0 #2563eb;
+}
+
+.navItem.active .navIcon {
+  color: #2563eb;
+}
+
+.navBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.15rem 0.45rem;
+  border-radius: var(--radius-full);
+  background: var(--status-healthy-bg);
+  color: var(--status-healthy);
+  border: 1px solid var(--status-healthy-border);
+}
+
+.navBadgeDemo {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #fde68a;
+}
+
+.badgePulse {
+  animation: pulseGlow 1.5s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.85); }
+}
+
+.footer {
+  padding: var(--spacing-4);
+  border-top: 1px solid var(--border-light);
+  background: #ffffff;
+}
+
+.hardwareCard {
+  padding: 0.85rem;
+  background: #f8fafc;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.hardwareHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.hardwareStatusDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--status-healthy);
+  box-shadow: 0 0 6px rgba(5, 150, 105, 0.4);
+}
+
+.hardwareTitle {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--text-primary);
+}
+
+.hardwareMetric {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.hardwareValue {
+  color: #2563eb;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+}
+
+.privacyRow {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  padding-top: 0.35rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.privacyIcon {
+  color: var(--status-healthy);
+}

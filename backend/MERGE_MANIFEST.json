@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {"archive": "retail-model-sanchari.zip", "used": ["detector", "tracker", "counter", "heatmap", "configuration concepts", "backend integration concepts"]},
+    {"archive": "retail-ai-shreeyanka.zip", "used": ["enhanced aspect-ratio-safe CV pipeline concepts", "enhanced tracker", "queue_predictor", "YOLOv8n weights"]},
+    {"archive": "RetailSense.zip", "used": ["SQLite inventory schema", "FastAPI inventory routes", "stock service", "shrinkage heuristic", "predictive stock API", "training-data export API"]}
+  ],
+  "conflict_resolution": {
+    "duplicate_detector_tracker_counter_heatmap": "one copy under edge/",
+    "duplicate_fastapi_backend": "one application under app/",
+    "configuration": "environment-backed app/core/config.py",
+    "database_access": "centralized app/core/database.py",
+    "realtime": "single WebSocket manager under app/ws/",
+    "model_weights": "single yolov8n.pt under models/",
+    "generated_databases": "excluded from release; created by database/init_db.py",
+    "cache_files": "excluded from release"
+  },
+  "runtime": {
+    "database": "SQLite with WAL, foreign keys and busy timeout",
+    "api": "FastAPI + Uvicorn",
+    "websocket": "/ws/live",
+    "edge_pipeline": "background daemon thread, opt-in with RETAILSENSE_CAMERA_ENABLED=true",
+    "external_integration": "optional JSON alert webhook; disabled by default",
+    "offline_first": true
+  }
+}

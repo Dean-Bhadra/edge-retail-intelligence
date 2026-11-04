@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Stock Depletion",
+  "type": "object",
+  "properties": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "shelf_id": {
+      "type": "string"
+    },
+    "items_removed": {
+      "type": "integer"
+    },
+    "depletion_rate_per_hour": {
+      "type": "number"
+    }
+  }
+}

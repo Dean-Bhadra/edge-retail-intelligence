@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+*.env.local
+
+# Database (keep schema, ignore runtime DBs)
+*.db
+!backend/database/schema.sql
+!backend/database/seed.sql
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Build output
+frontend/dist/
+
+# Video files (too large for git)
+backend/data/videos/*.mp4
+video/
+
+# Model weights (downloaded at runtime)
+backend/models/*.pt
+
+# Logs
+*.log
