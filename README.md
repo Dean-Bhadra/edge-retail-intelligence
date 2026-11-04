@@ -353,7 +353,7 @@ pytest tests/ -v
 
 ## 👥 Team
 
-Built with ❤️ for hackathon by **Dean Bhadra**
+Built with ❤️ for SIH2026 by **AlphaSpace**
 
 ---
 
